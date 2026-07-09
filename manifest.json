@@ -1,0 +1,23 @@
+{
+  "name": "PDF工具箱",
+  "appid": "",
+  "description": "免费好用的PDF处理工具",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": true,
+      "es6": true,
+      "postcss": true,
+      "minified": true,
+      "newFeature": true
+    },
+    "usingComponents": true,
+    "permission": {},
+    "requiredPrivateInfos": [],
+    "plugins": {},
+    "lazyCodeLoading": "requiredComponents"
+  }
+}

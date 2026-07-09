@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "PDF工具箱",
+        "navigationBarBackgroundColor": "#4F6EF7",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/tool/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#4F6EF7",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/result/index",
+      "style": {
+        "navigationBarTitleText": "处理结果",
+        "navigationBarBackgroundColor": "#4F6EF7",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "PDF工具箱",
+    "navigationBarBackgroundColor": "#4F6EF7",
+    "backgroundColor": "#F5F6FA"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^ad-(.*)": "@/components/Ad$1.vue"
+    }
+  }
+}

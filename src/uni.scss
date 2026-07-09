@@ -1,0 +1,43 @@
+/* 全局 SCSS 变量 */
+
+$primary: #4F6EF7;
+$primary-dark: #3D5CE5;
+$primary-light: #E8ECFF;
+
+$bg-color: #F5F6FA;
+$bg-white: #FFFFFF;
+
+$text-primary: #1A1A1A;
+$text-secondary: #666666;
+$text-hint: #999999;
+
+$border-color: #EBEDF0;
+$success: #52C41A;
+$danger: #FF4D4F;
+$warning: #FAAD14;
+
+$radius-sm: 8rpx;
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+
+/* 通用工具类 */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
